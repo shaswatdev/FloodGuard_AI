@@ -4,7 +4,7 @@
 
 Game for Good 2026 · PS01 Rebuild India: Intelligent Cities
 
-**▶ Play:** _add your GitHub Pages link here_  
+**▶ Play:** _add your GitHub Pages link here_ 
 **🎬 Demo video:** _add your video link here_
 
 ## How to play
